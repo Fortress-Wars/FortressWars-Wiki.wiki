@@ -1,11 +1,10 @@
 # ![aquaman-icon](https://github.com/Fortress-Wars/fortresswars.github.io/assets/97802425/27533955-40df-484e-a31b-d39b3ebd11d5)
 
 # Overview
-**Name:** Aquaman
-
-**Role:** Damage
 
 **Description:** A melee and ranged damage kit that excels in water environments.
+
+**Role:** Damage
 
 **Cost:** 500 Credits
 
