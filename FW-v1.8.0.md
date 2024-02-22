@@ -1,3 +1,5 @@
+_Release Date: December 12, 2023_
+
 # Overview
 - New Kits!
 - New Maps!
