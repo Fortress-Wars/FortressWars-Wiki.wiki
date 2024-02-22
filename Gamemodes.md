@@ -1,5 +1,9 @@
 # Gamemodes
 
+* [Classic](##Classic)
+* [King of the Hill](##King_of_the_Kill)
+* [Attack and Defend](##Attack_and_Defend)
+
 ## Classic
 **Overview:**
 
