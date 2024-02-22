@@ -1,3 +1,1 @@
-### Website: [www.fortresswars.net](https://www.fortresswars.net)
-### Minecraft IP: play.fortresswars.net
-### Discord: [discord.fortresswars.net](http://discord.fortresswars.net/)
+[Website](https://www.fortresswars.net) IP: play.fortresswars.net [Discord](http://discord.fortresswars.net/)
