@@ -56,3 +56,7 @@ Gain water breathing and regeneration while in water.
 While in water, deal extra damage when throwing your trident.
 
 ![Aquaman - Water Synergy](https://github.com/Fortress-Wars/fortresswars.github.io/assets/97802425/55104209-8e40-48f6-85a4-d4c10e0df990)
+
+# Developers
+- LinkFD
+- liamtheliam29
