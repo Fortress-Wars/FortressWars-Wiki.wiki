@@ -1,3 +1,5 @@
+_Release Date: January 21, 2024_
+
 # Overview
 - Bug Fixes
 ## Bug Fixes
