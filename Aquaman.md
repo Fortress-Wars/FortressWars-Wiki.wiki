@@ -36,8 +36,6 @@ The trident does more damage if the target is hit from a far distance.
 
 ![Aquaman - Trident Throw Far](https://github.com/Fortress-Wars/fortresswars.github.io/assets/97802425/6e41bc3b-1bba-445f-a9ca-431b9555c76b)
 
-![Aquaman - Water Sphere](https://github.com/Fortress-Wars/fortresswars.github.io/assets/97802425/801697e7-24de-4201-9ee5-628a1c3a47fa)
-
 ### Loyalty
 Left click your fist after your trident lands to retrieve it quicker. You can also pick up the trident by walking over it. The trident will also automatically return after a certain amount of time.
 
@@ -45,6 +43,8 @@ Left click your fist after your trident lands to retrieve it quicker. You can al
 
 ### Water Sphere
 Right click your water bucket to deploy a sphere of water. The water is stationary and will automatically disappear after a certain amount of time.
+
+![Aquaman - Water Sphere](https://github.com/Fortress-Wars/fortresswars.github.io/assets/97802425/801697e7-24de-4201-9ee5-628a1c3a47fa)
 
 ## Passives
 
