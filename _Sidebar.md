@@ -1,4 +1,5 @@
 # Fortress Wars
+* Home 
 * Getting Started
 * Gamemodes
 * Maps
