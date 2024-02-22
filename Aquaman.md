@@ -19,13 +19,11 @@
 
 # Abilities
 
-### Actives
 - [Trident](#Trident)
 - [Water Sphere](#Water-Sphere)
-### Passives
 - [Loyalty](#Loyalty)
-- [One with the Sea](#One-with-the-Sea)
-- [Water Synergy](#Water-Synergy)
+- [One with the Sea (Passive)](#One-with-the-Sea)
+- [Water Synergy (Passive)](#Water-Synergy)
 
 ## Actives
 
@@ -43,12 +41,12 @@ The trident does more damage if the target is hit from a far distance.
 
 ![Aquaman - Trident Throw Far](https://github.com/Fortress-Wars/fortresswars.github.io/assets/97802425/6e41bc3b-1bba-445f-a9ca-431b9555c76b)
 
-## Passives
-
 ### Loyalty
 Left click your fist after your trident lands to retrieve it quicker. You can also pick up the trident by walking over it. The trident will also automatically return after a certain amount of time.
 
 ![Aquaman - Loyalty](https://github.com/Fortress-Wars/fortresswars.github.io/assets/97802425/5cf58d5b-fe76-4ca5-8bc7-ddd5d24551d4)
+
+## Passives
 
 ### One With The Sea
 Gain water breathing and regeneration while in water.
