@@ -1,3 +1,5 @@
+_Release Date: August 27, 2023_
+
 Kit Changes:
 =============================================
 Aquaman
