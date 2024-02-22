@@ -1,1 +1,1 @@
-[Website](https://www.fortresswars.net) IP: play.fortresswars.net [Discord](http://discord.fortresswars.net/)
+IP: play.fortresswars.net --- [Discord](http://discord.fortresswars.net/)
