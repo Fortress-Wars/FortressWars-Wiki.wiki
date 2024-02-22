@@ -1,3 +1,5 @@
+_Release Date: December 22, 2023_
+
 # Overview
 - Christmas Themed Spawn
 - Kit Changes
