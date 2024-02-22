@@ -1,5 +1,5 @@
 # Fortress Wars
-* Home 
+* [Home](https://github.com/Fortress-Wars/fortresswars.github.io/wiki)
 * Getting Started
 * Gamemodes
 * Maps
