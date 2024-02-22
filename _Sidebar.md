@@ -3,7 +3,7 @@
 * Getting Started
 * Gamemodes
 * Maps
-* Kits
+* [Kits](https://github.com/Fortress-Wars/fortresswars.github.io/wiki/Kits)
 # Changelogs
 * [v1.8.2](https://github.com/Fortress-Wars/fortresswars.github.io/wiki/FW-v1.8.2)
 * [v1.8.1](https://github.com/Fortress-Wars/fortresswars.github.io/wiki/FW-v1.8.1)
