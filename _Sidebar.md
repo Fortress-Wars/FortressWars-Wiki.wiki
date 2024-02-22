@@ -1,7 +1,7 @@
 # Fortress Wars
 * [Home](https://github.com/Fortress-Wars/fortresswars.github.io/wiki)
 * Getting Started
-* Gamemodes
+* [Gamemodes](https://github.com/Fortress-Wars/fortresswars.github.io/wiki/Gamemodes)
 * Maps
 * [Kits](https://github.com/Fortress-Wars/fortresswars.github.io/wiki/Kits)
 # Changelogs
