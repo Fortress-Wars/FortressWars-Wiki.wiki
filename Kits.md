@@ -28,7 +28,6 @@ Index for all playable kits in Fortress Wars
 * [Prometheus]()
 * [Pyrotechnic]()
 * [Raven]()
-
 * [Sniper]()
 * [Soldier]()
 * [Sonic]()
