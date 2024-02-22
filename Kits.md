@@ -2,10 +2,10 @@
 Index for all playable kits in Fortress Wars
 
 ## Roles
-* [Damage](##Damage)
-* [Support](##Support)
-* [Tank](##Tank)
-* [Utility](##Utility)
+* [Damage](#Damage)
+* [Support](#Support)
+* [Tank](#Tank)
+* [Utility](#Utility)
 
 ## Damage
 * [Aquaman]()
