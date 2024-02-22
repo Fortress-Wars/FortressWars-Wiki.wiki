@@ -1,5 +1,4 @@
-# Content
-##### Overview
+# Overview
 - New Kits!
 - New Maps!
 - New Cosmetics!
