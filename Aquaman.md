@@ -1,4 +1,4 @@
-# ![aquaman-icon](https://github.com/Fortress-Wars/fortresswars.github.io/assets/97802425/27533955-40df-484e-a31b-d39b3ebd11d5) Aquaman
+# ![aquaman-icon](https://github.com/Fortress-Wars/fortresswars.github.io/assets/97802425/27533955-40df-484e-a31b-d39b3ebd11d5)
 
 **Description:** A melee and ranged damage kit that excels in water environments.
 
