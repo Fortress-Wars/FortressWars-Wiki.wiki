@@ -8,7 +8,7 @@ Index for all playable kits in Fortress Wars
 * [Utility](#Utility)
 
 ## Damage
-* [Aquaman]()
+* [Aquaman](https://github.com/Fortress-Wars/fortresswars.github.io/wiki/Aquaman)
 * [Bomber]()
 * [Brute]()
 * [Crusher]()
