@@ -1,1 +1,1 @@
-play.fortresswars.net [Discord](http://discord.fortresswars.net/)
+**play.fortresswars.net** [Discord](http://discord.fortresswars.net/)
